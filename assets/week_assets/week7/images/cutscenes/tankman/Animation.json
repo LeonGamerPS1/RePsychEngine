@@ -1,0 +1,72 @@
+{
+"AN":{
+"N":"tankman-fnf-lip-sync-back",
+"SN":"__BTA_TEMP_SPRITEMAP_PACKED_SYMBOL",
+"TL":{
+"L":[
+{
+"LN":"Ebene_1",
+"FR":[
+{
+"N":"TANK TALK 1 P1",
+"I":0,
+"DU":79,
+"E":[
+{"SI":{
+"SN":"TANK TALK 1 P1",
+"FF":0,
+"ST":"G",
+"TRP":{"x":0,"y":0},
+"LP":"LP",
+"MX":[1,0,0,1,211.85,-57.1]
+}}]},{
+"N":"TANK TALK 1 P2",
+"I":79,
+"DU":146,
+"E":[
+{"SI":{
+"SN":"TANK TALK 1 P2",
+"FF":0,
+"ST":"G",
+"TRP":{"x":0,"y":0},
+"LP":"LP",
+"MX":[1,0,0,1,159.65,-44.6]
+}}]},{
+"N":"TANK TALK 2",
+"I":225,
+"DU":279,
+"E":[
+{"SI":{
+"SN":"TANK TALK 2",
+"FF":0,
+"ST":"G",
+"TRP":{"x":0,"y":0},
+"LP":"LP",
+"MX":[1,0,0,1,206.25,-60.3]
+}}]},{
+"N":"TANK TALK 3 P1 UNCUT",
+"I":504,
+"DU":408,
+"E":[
+{"SI":{
+"SN":"TANK TALK 3 P1 UNCUT",
+"FF":0,
+"ST":"G",
+"TRP":{"x":0,"y":0},
+"LP":"LP",
+"MX":[1,0,0,1,206.25,-60.35]
+}}]},{
+"N":"TANK TALK 3 P2 UNCUT",
+"I":912,
+"DU":360,
+"E":[
+{"SI":{
+"SN":"TANK TALK 3 P2 UNCUT",
+"FF":0,
+"ST":"G",
+"TRP":{"x":0,"y":0},
+"LP":"LP",
+"MX":[1,0,0,1,206.25,-60.35]
+}}]}
+]}
+]}}}

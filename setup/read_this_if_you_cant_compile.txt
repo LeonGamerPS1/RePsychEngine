@@ -1,0 +1,3 @@
+https://github.com/LeonGamerPSI/RePsych/blob/develop/.hxpkg
+haxelib install hxpkg
+haxelib run hxpkg install
